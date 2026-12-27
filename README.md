@@ -1,0 +1,1 @@
+# thelook-mini-project-sql
