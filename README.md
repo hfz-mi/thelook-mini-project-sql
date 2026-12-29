@@ -15,3 +15,7 @@ Menganalisis performa penjualan, status order, dan kategori produk pada dataset 
 
 - SQL (Google BigQuery)
 - GitHub
+
+## Hasil Analisis
+
+
